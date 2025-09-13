@@ -1,0 +1,453 @@
+<div style="text-align:center; margin-bottom:15px; font-size:20px; font-weight:bold;
+     background: linear-gradient(90deg, #ff0055, #ff9900, #00ccff, #00ff99);
+     -webkit-background-clip: text;
+     -webkit-text-fill-color: transparent;">
+   KATA KATA HARI INI
+</div>
+   
+</div>
+<div align="center">
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Capriola&size=25&duration=4000&pause=450&color=F70069&background=FFFFAA00&center=true&random=false&width=600&height=160&lines=Jangan+tunggu+sempurna;Untuk+melangkah;Karena+langkah+kecil+hari+ini;Lebih+berharga+Daripada+rencana;besar+yang+tak+pernah+dijalankan"
+</div>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cek Area Kuota AKRAB XL</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: linear-gradient(135deg, #e0f2ff, #f9faff);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    h1 {
+      color: #0047ab;
+      margin-bottom: 20px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+    #searchInput {
+      width: 100%;
+      max-width: 500px;
+      padding: 14px 16px;
+      font-size: 1rem;
+      border: 2px solid #0077ff;
+      border-radius: 10px;
+      outline: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    #searchInput:focus {
+      border-color: #0051ba;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    }
+    #results {
+      margin-top: 20px;
+      width: 100%;
+      max-width: 600px;
+      display: grid;
+      gap: 12px;
+    }
+    .card {
+      background: #fff;
+      padding: 15px 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+    .nama {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #003d99;
+    }
+    .info {
+      font-size: 0.95rem;
+      color: #555;
+      margin-top: 4px;
+    }
+    #groupSection {
+      max-width: 500px;
+      margin: 30px auto 0;
+      background: #0077ff;
+      color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    #groupSection h3 { margin: 0 0 8px; }
+    #groupSection a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 10px 20px;
+      background: #fff;
+      color: #0077ff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+    #groupSection a:hover {
+      background: #0051ba;
+      color: #fff;
+    }
+    footer {
+      margin-top: auto;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body></body>
+  <h1>CEK AREA KUOTA AKRAB XL/AXIS</h1>
+  <input type="text" id="searchInput" placeholder="Cari kabupaten/kota..." onkeyup="cekArea()" />
+
+  <div id="results">Masukkan nama kabupaten/kota untuk cek area.</div>
+
+  <!-- Grup WhatsApp -->
+  <div id="groupSection">
+    <h3>Grup WhatsApp</h3>
+    <p>Jangan Lupa Join Grup <strong>LAPAK DINN STORE</strong> untuk mendapatkan kuoa xl / axis murah dan 100% aman tentunya 🤗🤗</p>
+    <a href="https://chat.whatsapp.com/Hp9kWDJdqjxIh11OyeSbIa?mode=ac_t"
+       target="_blank" rel="noopener noreferrer">
+       Gabung Grup WhatsApp
+    </a>
+  </div>
+</body>  
+  <footer>Copyright © 2025 - DINN STORE</footer>
+
+  <script>const areaMap = {
+  // ================== BANTEN ==================
+  "Kota Tangerang Selatan": {prov: "Banten", area: "Area 2"},
+  "Kota Tangerang": {prov: "Banten", area: "Area 2"},
+  "Kab. Tangerang": {prov: "Banten", area: "Area 2"},
+  "Kab. Pandeglang": {prov: "Banten", area: "Area 2"},
+  "Kab. Lebak": {prov: "Banten", area: "Area 2"},
+  "Kab. Serang": {prov: "Banten", area: "Area 2"},
+  "Kota Serang": {prov: "Banten", area: "Area 2"},
+  "Kota Cilegon": {prov: "Banten", area: "Area 2"},
+
+  // ================== DKI JAKARTA ==================
+  "Kota Jakarta Pusat": {prov: "DKI Jakarta", area: "Area 2"},
+  "Kota Jakarta Selatan": {prov: "DKI Jakarta", area: "Area 2"},
+  "Kota Jakarta Barat": {prov: "DKI Jakarta", area: "Area 2"},
+  "Kota Jakarta Timur": {prov: "DKI Jakarta", area: "Area 2"},
+  "Kota Jakarta Utara": {prov: "DKI Jakarta", area: "Area 2"},
+  "Kab. Kepulauan Seribu": {prov: "DKI Jakarta", area: "Area 3"},
+
+  // ================== DI YOGYAKARTA ==================
+  "Kab. Kulon Progo": {prov: "DI Yogyakarta", area: "Area 1"},
+  "Kota Yogyakarta": {prov: "DI Yogyakarta", area: "Area 1"},
+  "Kab. Sleman": {prov: "DI Yogyakarta", area: "Area 1"},
+  "Kab. Bantul": {prov: "DI Yogyakarta", area: "Area 1"},
+  "Kab. Gunungkidul": {prov: "DI Yogyakarta", area: "Area 1"},
+
+  // ================== JAWA BARAT ==================
+  "Kab. Bandung": {prov: "Jawa Barat", area: "Area 1"},
+  "Kab. Kuningan": {prov: "Jawa Barat", area: "Area 1"},
+  "Kab. Purwakarta": {prov: "Jawa Barat", area: "Area 1"},
+  "Kota Bandung": {prov: "Jawa Barat", area: "Area 1"},
+
+  "Kab. Bandung Barat": {prov: "Jawa Barat", area: "Area 2"},
+  "Kota Cimahi": {prov: "Jawa Barat", area: "Area 2"},
+  "Kab. Cirebon": {prov: "Jawa Barat", area: "Area 2"},
+  "Kota Cirebon": {prov: "Jawa Barat", area: "Area 2"},
+  "Kab. Indramayu": {prov: "Jawa Barat", area: "Area 2"},
+  "Kab. Subang": {prov: "Jawa Barat", area: "Area 2"},
+
+  "Kab. Bogor": {prov: "Jawa Barat", area: "Area 3"},
+  "Kota Bogor": {prov: "Jawa Barat", area: "Area 3"},
+  "Kota Depok": {prov: "Jawa Barat", area: "Area 3"},
+  "Kota Bekasi": {prov: "Jawa Barat", area: "Area 3"},
+  "Kab. Bekasi": {prov: "Jawa Barat", area: "Area 3"},
+  "Kota Banjar": {prov: "Jawa Barat", area: "Area 3"},
+  "Kab. Ciamis": {prov: "Jawa Barat", area: "Area 3"},
+  "Kab. Tasikmalaya": {prov: "Jawa Barat", area: "Area 3"},
+  "Kota Tasikmalaya": {prov: "Jawa Barat", area: "Area 3"},
+  "Kab. Majalengka": {prov: "Jawa Barat", area: "Area 3"},
+  "Kab. Sumedang": {prov: "Jawa Barat", area: "Area 3"},
+  "Kab. Garut": {prov: "Jawa Barat", area: "Area 3"},
+
+  "Kab. Cianjur": {prov: "Jawa Barat", area: "Area 4"},
+  "Kab. Pangandaran": {prov: "Jawa Barat", area: "Area 4"},
+  "Kab. Karawang": {prov: "Jawa Barat", area: "Area 4"},
+  "Kota Sukabumi": {prov: "Jawa Barat", area: "Area 4"},
+  "Kab. Sukabumi": {prov: "Jawa Barat", area: "Area 4"},
+
+  // ================== JAWA TENGAH ==================
+  "Kab. Tegal": {prov: "Jawa Tengah", area: "Area 2"},
+  "Kota Surakarta": {prov: "Jawa Tengah", area: "Area 2"},
+  "Kota Tegal": {prov: "Jawa Tengah", area: "Area 2"},
+  "Kab. Brebes": {prov: "Jawa Tengah", area: "Area 2"},
+  "Kab. Kebumen": {prov: "Jawa Tengah", area: "Area 2"},
+  "Kab. Pemalang": {prov: "Jawa Tengah", area: "Area 2"},
+  "Kota Semarang": {prov: "Jawa Tengah", area: "Area 2"},
+
+  "Kab. Boyolali": {prov: "Jawa Tengah", area: "Area 3"},
+  "Kota Salatiga": {prov: "Jawa Tengah", area: "Area 3"},
+  "Kab. Semarang": {prov: "Jawa Tengah", area: "Area 3"},
+  "Kab. Cilacap": {prov: "Jawa Tengah", area: "Area 3"},
+  "Kab. Grobogan": {prov: "Jawa Tengah", area: "Area 3"},
+  "Kab. Kendal": {prov: "Jawa Tengah", area: "Area 3"},
+  "Kab. Rembang": {prov: "Jawa Tengah", area: "Area 3"},
+
+  "Kota Pekalongan": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Pekalongan": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Batang": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Purbalingga": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Kudus": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Sukoharjo": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Klaten": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kota Magelang": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Banyumas": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Magelang": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Temanggung": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Sragen": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Banjarnegara": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Karanganyar": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Wonosobo": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Jepara": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Demak": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Purworejo": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Blora": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Wonogiri": {prov: "Jawa Tengah", area: "Area 4"},
+  "Kab. Pati": {prov: "Jawa Tengah", area: "Area 4"},
+
+  // ================== JAWA TIMUR ==================
+  "Kota Probolinggo": {prov: "Jawa Timur", area: "Area 2"},
+  "Kab. Bangkalan": {prov: "Jawa Timur", area: "Area 2"},
+  "Kab. Sidoarjo": {prov: "Jawa Timur", area: "Area 2"},
+  "Kab. Banyuwangi": {prov: "Jawa Timur", area: "Area 2"},
+  "Kota Surabaya": {prov: "Jawa Timur", area: "Area 2"},
+  "Kab. Sampang": {prov: "Jawa Timur", area: "Area 2"},
+  "Kab. Pamekasan": {prov: "Jawa Timur", area: "Area 2"},
+  "Kab. Sumenep": {prov: "Jawa Timur", area: "Area 2"},
+  "Kab. Pacitan": {prov: "Jawa Timur", area: "Area 2"},
+
+  "Kab. Lumajang": {prov: "Jawa Timur", area: "Area 3"},
+  "Kab. Probolinggo": {prov: "Jawa Timur", area: "Area 3"},
+
+  "Kab. Jombang": {prov: "Jawa Timur", area: "Area 4"},
+  "Kota Blitar": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Blitar": {prov: "Jawa Timur", area: "Area 4"},
+  "Kota Kediri": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Lamongan": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Kediri": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Ngawi": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Mojokerto": {prov: "Jawa Timur", area: "Area 4"},
+  "Kota Mojokerto": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Magetan": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Gresik": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Tulungagung": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Nganjuk": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Pasuruan": {prov: "Jawa Timur", area: "Area 4"},
+  "Kota Pasuruan": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Bojonegoro": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Madiun": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Bondowoso": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Tuban": {prov: "Jawa Timur", area: "Area 4"},
+  "Kota Madiun": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Situbondo": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Jember": {prov: "Jawa Timur", area: "Area 4"},
+  "Kota Malang": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Malang": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Ponorogo": {prov: "Jawa Timur", area: "Area 4"},
+  "Kota Batu": {prov: "Jawa Timur", area: "Area 4"},
+  "Kab. Trenggalek": {prov: "Jawa Timur", area: "Area 4"},
+  // ================== ACEH ==================
+"Kab. Aceh Barat Daya": {prov: "Nanggroe Aceh Darussalam", area: "Area 2"},
+"Kab. Aceh Besar": {prov: "Nanggroe Aceh Darussalam", area: "Area 2"},
+"Kota Sabang": {prov: "Nanggroe Aceh Darussalam", area: "Area 2"},
+"Kab. Gayo Lues": {prov: "Nanggroe Aceh Darussalam", area: "Area 2"},
+
+"Kab. Aceh Jaya": {prov: "Nanggroe Aceh Darussalam", area: "Area 3"},
+"Kab. Aceh Selatan": {prov: "Nanggroe Aceh Darussalam", area: "Area 3"},
+"Kab. Aceh Tenggara": {prov: "Nanggroe Aceh Darussalam", area: "Area 3"},
+"Kab. Nagan Raya": {prov: "Nanggroe Aceh Darussalam", area: "Area 3"},
+"Kota Banda Aceh": {prov: "Nanggroe Aceh Darussalam", area: "Area 3"},
+
+"Kab. Aceh Barat": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Aceh Singkil": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Aceh Tamiang": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Aceh Tengah": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kota Subulussalam": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Bener Meriah": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Aceh Utara": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kota Lhokseumawe": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Pidie": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Aceh Timur": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Simeulue": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kota Langsa": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Bireuen": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+"Kab. Pidie Jaya": {prov: "Nanggroe Aceh Darussalam", area: "Area 4"},
+
+// ================== SUMATERA UTARA ==================
+"Kab. Karo": {prov: "Sumatera Utara", area: "Area 2"},
+"Kota Medan": {prov: "Sumatera Utara", area: "Area 2"},
+"Kab. Dairi": {prov: "Sumatera Utara", area: "Area 2"},
+
+"Kota Binjai": {prov: "Sumatera Utara", area: "Area 3"},
+"Kota Tebing Tinggi": {prov: "Sumatera Utara", area: "Area 3"},
+"Kab. Serdang Bedagai": {prov: "Sumatera Utara", area: "Area 3"},
+"Kab. Langkat": {prov: "Sumatera Utara", area: "Area 3"},
+"Kab. Deli Serdang": {prov: "Sumatera Utara", area: "Area 3"},
+"Kab. Batu Bara": {prov: "Sumatera Utara", area: "Area 3"},
+"Kota Tanjung Balai": {prov: "Sumatera Utara", area: "Area 3"},
+"Kab. Asahan": {prov: "Sumatera Utara", area: "Area 3"},
+"Kota Gunungsitoli": {prov: "Sumatera Utara", area: "Area 3"},
+"Kab. Nias Barat": {prov: "Sumatera Utara", area: "Area 3"},
+"Kab. Nias Selatan": {prov: "Sumatera Utara", area: "Area 3"},
+"Kab. Nias Utara": {prov: "Sumatera Utara", area: "Area 3"},
+
+"Kab. Pakpak Bharat": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Mandailing Natal": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Padang Lawas": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Labuhanbatu Utara": {prov: "Sumatera Utara", area: "Area 4"},
+"Kota Padangsidimpuan": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Tapanuli Selatan": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Labuhanbatu Selatan": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Labuhanbatu": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Tapanuli Utara": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Padang Lawas Utara": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Humbang Hasundutan": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Simalungun": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Toba Samosir": {prov: "Sumatera Utara", area: "Area 4"},
+"Kota Pematangsiantar": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Tapanuli Tengah": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Samosir": {prov: "Sumatera Utara", area: "Area 4"},
+"Kota Sibolga": {prov: "Sumatera Utara", area: "Area 4"},
+"Kab. Nias": {prov: "Sumatera Utara", area: "Area 4"},
+
+// ================== SUMATERA BARAT ==================
+"Kab. Kepulauan Mentawai": {prov: "Sumatera Barat", area: "Area 2"},
+
+"Kota Payakumbuh": {prov: "Sumatera Barat", area: "Area 3"},
+"Kota Padang Panjang": {prov: "Sumatera Barat", area: "Area 3"},
+"Kab. Sijunjung": {prov: "Sumatera Barat", area: "Area 3"},
+"Kab. Padang Pariaman": {prov: "Sumatera Barat", area: "Area 3"},
+"Kota Padang": {prov: "Sumatera Barat", area: "Area 3"},
+"Kab. Solok Selatan": {prov: "Sumatera Barat", area: "Area 3"},
+
+"Kab. Pasaman Barat": {prov: "Sumatera Barat", area: "Area 4"},
+"Kab. Pasaman": {prov: "Sumatera Barat", area: "Area 4"},
+"Kab. Lima Puluh Kota": {prov: "Sumatera Barat", area: "Area 4"},
+"Kab. Tanah Datar": {prov: "Sumatera Barat", area: "Area 4"},
+"Kab. Dharmasraya": {prov: "Sumatera Barat", area: "Area 4"},
+"Kota Solok": {prov: "Sumatera Barat", area: "Area 4"},
+"Kab. Agam": {prov: "Sumatera Barat", area: "Area 4"},
+"Kab. Solok": {prov: "Sumatera Barat", area: "Area 4"},
+"Kota Bukittinggi": {prov: "Sumatera Barat", area: "Area 4"},
+"Kota Pariaman": {prov: "Sumatera Barat", area: "Area 4"},
+"Kota Sawahlunto": {prov: "Sumatera Barat", area: "Area 4"},
+"Kab. Pesisir Selatan": {prov: "Sumatera Barat", area: "Area 4"},
+
+// ================== RIAU ==================
+"Kota Pekanbaru": {prov: "Riau", area: "Area 2"},
+
+"Kab. Kuantan Singingi": {prov: "Riau", area: "Area 3"},
+"Kab. Pelalawan": {prov: "Riau", area: "Area 3"},
+"Kab. Kampar": {prov: "Riau", area: "Area 3"},
+"Kab. Siak": {prov: "Riau", area: "Area 3"},
+"Kota Dumai": {prov: "Riau", area: "Area 3"},
+"Kab. Rokan Hilir": {prov: "Riau", area: "Area 3"},
+"Kab. Indragiri Hulu": {prov: "Riau", area: "Area 3"},
+"Kab. Kepulauan Meranti": {prov: "Riau", area: "Area 3"},
+"Kab. Bengkalis": {prov: "Riau", area: "Area 3"},
+
+"Kab. Rokan Hulu": {prov: "Riau", area: "Area 4"},
+"Kab. Indragiri Hilir": {prov: "Riau", area: "Area 4"},
+
+// ================== KEPULAUAN RIAU ==================
+"Kota Batam": {prov: "Kepulauan Riau", area: "Area 2"},
+
+"Kab. Karimun": {prov: "Kepulauan Riau", area: "Area 3"},
+"Kab. Bintan": {prov: "Kepulauan Riau", area: "Area 3"},
+"Kota Tanjung Pinang": {prov: "Kepulauan Riau", area: "Area 3"},
+
+"Kab. Lingga": {prov: "Kepulauan Riau", area: "Area 4"},
+"Kab. Kepulauan Anambas": {prov: "Kepulauan Riau", area: "Area 4"},
+"Kab. Natuna": {prov: "Kepulauan Riau", area: "Area 4"},
+
+// ================== JAMBI ==================
+"Kab. Batanghari": {prov: "Jambi", area: "Area 3"},
+"Kota Jambi": {prov: "Jambi", area: "Area 3"},
+"Kab. Tanjung Jabung Barat": {prov: "Jambi", area: "Area 3"},
+"Kab. Muaro Jambi": {prov: "Jambi", area: "Area 3"},
+"Kab. Sarolangun": {prov: "Jambi", area: "Area 3"},
+
+"Kab. Tanjung Jabung Timur": {prov: "Jambi", area: "Area 4"},
+"Kab. Kerinci": {prov: "Jambi", area: "Area 4"},
+"Kab. Bungo": {prov: "Jambi", area: "Area 4"},
+"Kab. Tebo": {prov: "Jambi", area: "Area 4"},
+"Kab. Merangin": {prov: "Jambi", area: "Area 4"},
+"Kota Sungai Penuh": {prov: "Jambi", area: "Area 4"},
+
+// ================== BENGKULU ==================
+"Kab. Seluma": {prov: "Bengkulu", area: "Area 3"},
+
+"Kab. Bengkulu Selatan": {prov: "Bengkulu", area: "Area 4"},
+"Kab. Kaur": {prov: "Bengkulu", area: "Area 4"},
+"Kab. Lebong": {prov: "Bengkulu", area: "Area 4"},
+"Kab. Rejang Lebong": {prov: "Bengkulu", area: "Area 4"},
+"Kab. Bengkulu Tengah": {prov: "Bengkulu", area: "Area 4"},
+"Kota Bengkulu": {prov: "Bengkulu", area: "Area 4"},
+"Kab. Bengkulu Utara": {prov: "Bengkulu", area: "Area 4"},
+"Kab. Kepahiang": {prov: "Bengkulu", area: "Area 4"},
+"Kab. Muko Muko": {prov: "Bengkulu", area: "Area 4"},
+
+// ================== SUMATERA SELATAN ==================
+"Kab. Ogan Komering Ilir": {prov: "Sumatera Selatan", area: "Area 3"},
+"Kab. Penukal Abab Lematang Ilir": {prov: "Sumatera Selatan", area: "Area 3"},
+"Kab. Banyuasin": {prov: "Sumatera Selatan", area: "Area 3"},
+"Kota Palembang": {prov: "Sumatera Selatan", area: "Area 3"},
+"Kab. Ogan Ilir": {prov: "Sumatera Selatan", area: "Area 3"},
+
+"Kab. Ogan Komering Ulu Timur": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kab. Ogan Komering Ulu Selatan": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kab. Ogan Komering Ulu": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kab. Musi Rawas": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kab. Musi Rawas Utara": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kab. Empat Lawang": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kota Pagar Alam": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kota Lubuk Linggau": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kab. Musi Banyuasin": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kab. Muara Enim": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kab. Lahat": {prov: "Sumatera Selatan", area: "Area 4"},
+"Kota Prabumulih": {prov: "Sumatera Selatan", area: "Area 4"},
+
+// ================== LAMPUNG ==================
+"Kab. Lampung Tengah": {prov: "Lampung", area: "Area 3"},
+"Kab. Pringsewu": {prov: "Lampung", area: "Area 3"},
+"Kota Metro": {prov: "Lampung", area: "Area 3"},
+"Kab. Pesawaran": {prov: "Lampung", area: "Area 3"},
+"Kab. Lampung Selatan": {prov: "Lampung", area: "Area 3"},
+"Kota Bandar Lampung": {prov: "Lampung", area: "Area 3"},
+
+"Kab. Lampung Barat": {prov: "Lampung", area: "Area 4"},
+"Kab. Lampung Timur": {prov: "Lampung", area: "Area 4"},
+"Kab. Tulang Bawang Barat": {prov: "Lampung", area: "Area 4"},
+"Kab. Way Kanan": {prov: "Lampung", area: "Area 4"},
+"Kab. Tulang Bawang": {prov: "Lampung", area: "Area 4"},
+"Kab. Tanggamus": {prov: "Lampung", area: "Area 4"},
+"Kab. Pesisir Barat": {prov: "Lampung", area: "Area 4"},
+"Kab. Lampung Utara": {prov: "Lampung", area: "Area 4"},
+"Kab. Mesuji": {prov: "Lampung", area: "Area 4"},
+
+// ================== KEP. BANGKA BELITUNG ==================
+"Kab. Bangka Selatan": {prov: "Kepulauan Bangka Belitung", area: "Area 2"},
+"Kota Pangkal Pinang": {prov: "Kepulauan Bangka Belitung", area: "Area 2"},
+"Kab. Belitung": {prov: "Kepulauan Bangka Belitung", area: "Area 2"},
+"Kab. Belitung Timur": {prov: "Kepu)
